@@ -1,0 +1,44 @@
+{
+  "F.m.rep.lb.m0_9": {
+    "value": 0.997633085012149,
+    "display": "1.00 (95% CI 0.98, 1.01)",
+    "script": "models/F/08_reporting.R",
+    "description": "RR of live births reported for month m per +1 deg C anomaly sustained over months 0-9; lo=0.982312 hi=1.01319"
+  },
+  "F.m.rep.lb.n": {
+    "value": 60502,
+    "display": "60,502",
+    "script": "models/F/08_reporting.R",
+    "description": "unit-months, live births reported model"
+  },
+  "F.m.rep.lb.post": {
+    "value": 0.99928690271363,
+    "display": "1.00 (95% CI 1.00, 1.00)",
+    "script": "models/F/08_reporting.R",
+    "description": "RR of live births reported for month m per +1 deg C anomaly in months +1 and +2 (after the month), same fixed effects; lo=0.995264 hi=1.00333"
+  },
+  "F.m.rep.rule": {
+    "value": false,
+    "display": "no evidence of a reporting mechanism in total births",
+    "script": "models/F/08_reporting.R",
+    "description": "amendment 3 rule: months +1,+2 anomaly RR for total births reported has a 95% CI excluding 1"
+  },
+  "F.m.rep.tb.m0_9": {
+    "value": 0.998321746190368,
+    "display": "1.00 (95% CI 0.98, 1.01)",
+    "script": "models/F/08_reporting.R",
+    "description": "RR of total births reported for month m per +1 deg C anomaly sustained over months 0-9; lo=0.983013 hi=1.01387"
+  },
+  "F.m.rep.tb.n": {
+    "value": 60502,
+    "display": "60,502",
+    "script": "models/F/08_reporting.R",
+    "description": "unit-months, total births reported model"
+  },
+  "F.m.rep.tb.post": {
+    "value": 0.999455607848247,
+    "display": "1.00 (95% CI 1.00, 1.00)",
+    "script": "models/F/08_reporting.R",
+    "description": "RR of total births reported for month m per +1 deg C anomaly in months +1 and +2 (after the month), same fixed effects; lo=0.995474 hi=1.00345"
+  }
+}

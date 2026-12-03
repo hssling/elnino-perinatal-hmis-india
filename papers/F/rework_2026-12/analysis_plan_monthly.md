@@ -110,3 +110,14 @@ Pregnancy-mean El Niño and La Niña parts of the ONI (months 1–9), with link 
 
 - **Problem:** section 6 asks for a natural cubic spline with "df 3" and knots at the 10th, 50th and 90th percentiles. These conflict, because three interior knots give 4 degrees of freedom.
 - **Resolution:** the knot locations are kept and the df follows from them. Both splines (months 1–3 mean anomaly; months 1–3 mean absolute temperature) are natural cubic splines with interior knots at the 10th, 50th and 90th percentiles of the analysed rows and boundary knots at the range: df 4.
+
+## Amendment 3 (3 December 2026, after the results above; an additional analysis, labelled as such, fixed before it was run)
+
+- **Question:** the post-birth placebo association (section 4) needs a mechanism. The Ministry's HMIS user guidelines require facilities to report a month's data by the 5th of the following month (districts by the 10th, states by the 20th). A month's counts are therefore compiled and entered during the next month, so the weather of that month could affect what is recorded.
+- **Test:** births reported for month m cannot be caused by anomalies in months m + 1 and m + 2.
+  - Model: total births reported (tb, no offset) regressed on the same exposures and fixed effects as the primary model, Poisson with errors clustered by unit, on the same rows.
+  - Reported: the RR of total births reported per +1 °C anomaly in months +1 and +2 together, and for months 0–9.
+  - Repeated for live births reported (lb).
+- **Rule, fixed now:** if the months +1 and +2 anomaly RR for total births reported has a 95% CI excluding 1, the text will say that the number of births recorded for a month varies with the weather of the following months, consistent with a reporting mechanism for the placebo association. Otherwise it will say that total births recorded gave no evidence of this mechanism.
+- **Labelling:** the manuscript reports this as an additional analysis added after peer review of an earlier version.
+- **Code and outputs:** `models/F/08_reporting.R` writes keys `F.m.rep.*` to `papers/F/rework_2026-12/results_reporting.json`.
