@@ -4,6 +4,8 @@ Code, every reported number and the aggregate data of a pre-specified link-unit-
 
 Repository: https://github.com/hssling/elnino-perinatal-hmis-india
 
+**Version 1.2.0 (December 2026)** adds a monthly distributed-lag analysis of stillbirth, fixed with two dated amendments in `papers/F/rework_2026-12/analysis_plan_monthly.md` before any monthly model was fitted (see the timeline below): the monthly temperature anomaly and the rainfall deficit min(SPI-1, 0) in the birth month and each of the nine months before it, with the two months after birth as a placebo (`pipeline/hmis/perinatal_monthly.py`; climate-only table `data/derived/hmis/perinatal_monthly_exposure.csv.gz`); Poisson models with unit, year-month and state-by-calendar-month fixed effects; the anomaly by the season in which it occurred; spline shapes; persistence of anomalies; sensitivity analyses; and El Niño as a supplementary model (`models/F/07_monthly.R`; keys `F.m.*` in `papers/F/rework_2026-12/results_monthly.json`; tables in `papers/F/rework_2026-12/output/`). Run: `python -m pipeline.hmis.perinatal_monthly`, then from `models/`, `Rscript F/07_monthly.R`. Earlier versions are unchanged in their archives.
+
 **Version 1.1.0 (23 November 2026)** adds a weekly-exposure analysis of stillbirth, fixed in `papers/F/analysis_plan_weekly.md` before any weekly model was fitted: daily maximum-temperature anomalies and a 28-day standardised precipitation index averaged into 40 gestational weeks (`pipeline/hmis/perinatal_weekly.py`; climate-only tables `data/derived/hmis/perinatal_weekly_exposure.csv.gz` and `perinatal_weekly_oni.csv.gz`), distributed-lag Poisson models with unit, year-month and state-by-calendar-month fixed effects, season-specific curves, the relative excess risk due to interaction with a cluster bootstrap, E-values, selection weighting and sensitivity analyses (`models/F/05_weekly.R`, `models/F/R/weekly_f.R`; outputs `models/F/output/w_*.csv`; keys `F.w.*` in `papers/F/results.json`, section 15 of the contract). Low birth weight is not part of this analysis. Version 1.0.0 is unchanged in its archive.
 
 **Paper (manuscript; the citation will be added on publication):**
@@ -28,6 +30,9 @@ Timeline, from the history of the author's working repository (first commit of e
 | Power simulation design (`models/F/01_power.R`) | `models/F/01_power.R` | 2026-11-08 23:17 (`a50832e`) |
 | First exposure model (`models/F/02_primary.R`) | `models/F/02_primary.R` | 2026-11-09 02:48 (`812f251`) |
 | First results file (`papers/F/results.json`) | `papers/F/results.json` | 2026-11-09 17:17 (`5581bab`) |
+| Monthly analysis plan (`papers/F/rework_2026-12/analysis_plan_monthly.md`) | `papers/F/rework_2026-12/analysis_plan_monthly.md` | 2026-12-03 18:04 (`4424cf9`) |
+| Monthly exposure table (`data/derived/hmis/perinatal_monthly_exposure.csv.gz`) | `data/derived/hmis/perinatal_monthly_exposure.csv.gz` | 2026-12-03 18:07 (`6beb218`) |
+| Monthly distributed-lag model (`models/F/07_monthly.R`) | `models/F/07_monthly.R` | 2026-12-03 18:11 (`429160c`) |
 
 **Differences from the author's working copies.** The copies here differ from the committed originals only in these ways:
 - local drive paths are replaced by repository-relative ones (`<repo>`);
@@ -42,13 +47,13 @@ Internal decision identifiers (for example "ruling", "R7" or "Task 8") refer to 
 ```
 ./                                 11 files
 data/derived/                      enso_monthly.csv
-data/derived/hmis/                 8 files
+data/derived/hmis/                 9 files
                                    # release panel (small counts suppressed), climate by link unit and month, gate, flag, break and d24 reports
 docs/superpowers/specs/            2026-10-26-paper-f-perinatal-hmis-design.md
 models/                            .Rprofile, DESCRIPTION, renv.lock, setup.R
 models/D/R/                        contract.R
 models/E/R/                        common_e.R, monthly.R, power.R, secondary.R, verdicts.R
-models/F/                          9 files
+models/F/                          10 files
                                    # R analysis: run_all.R and steps 00-04
 models/F/R/                        8 files
                                    # helpers: perinatal panel, power, primary and secondary fits, verdicts, results
@@ -65,11 +70,15 @@ papers/F/figures/data/             figure_1.csv, figure_2.csv, figure_3.csv, fig
                                    # figure data
 papers/F/output/                   9 files
                                    # aggregate outputs of models/F
+papers/F/rework_2026-12/           analysis_plan_monthly.md, results_monthly.json
+                                   # monthly distributed-lag analysis: plan with amendments, results, tables, figure script
+papers/F/rework_2026-12/figures/   make_figures.py
+papers/F/rework_2026-12/output/    6 files
 papers/F/tables/                   make_tables.py, table1_crosswalk.md, table2_panel.md
                                    # descriptive tables and their data
 papers/F/tables/data/              table2.csv
 pipeline/                          14 files
-pipeline/hmis/                     24 files
+pipeline/hmis/                     25 files
                                    # HMIS download, parsing, crosswalk, flags, panel, gates and the Paper F perinatal modules
 pipeline/outcomes/                 __init__.py, fetch.py, gates.py, states.py
 pipeline/reference/                hmis_link_units.csv, hmis_perinatal_crosswalk.csv, hmis_perinatal_reviewed.csv, hmis_sources.csv, state_frame.csv

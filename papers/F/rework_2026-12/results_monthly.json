@@ -1,0 +1,728 @@
+{
+  "F.m.abs.rr_p90": {
+    "value": 0.989530219367112,
+    "display": "0.99 (95% CI 0.96, 1.02)",
+    "script": "models/F/07_monthly.R",
+    "description": "RR at the 90th percentile of months 1-3 mean absolute Tmax (36.9 deg C) vs the median (31.4 deg C); lo=0.958302 hi=1.02178"
+  },
+  "F.m.abs.rr_p99": {
+    "value": 0.942671717567704,
+    "display": "0.94 (95% CI 0.90, 0.99)",
+    "script": "models/F/07_monthly.R",
+    "description": "RR at the 99th percentile of months 1-3 mean absolute Tmax (40.0 deg C) vs the median (31.4 deg C); lo=0.89696 hi=0.990713"
+  },
+  "F.m.aic.primary": {
+    "value": 548390.091406735,
+    "display": "548390.1",
+    "script": "models/F/07_monthly.R",
+    "description": "AIC, primary model"
+  },
+  "F.m.aic.season_exp": {
+    "value": 546537.501067264,
+    "display": "546537.5",
+    "script": "models/F/07_monthly.R",
+    "description": "AIC, exposure-season model (same rows)"
+  },
+  "F.m.aic.season_exp_diff": {
+    "value": 1852.59033947065,
+    "display": "1852.6",
+    "script": "models/F/07_monthly.R",
+    "description": "AIC of primary minus AIC of exposure-season model (> 0 favours season-specific terms)"
+  },
+  "F.m.anom.l0": {
+    "value": 1.00570072180418,
+    "display": "1.01 (95% CI 1.00, 1.01)",
+    "script": "models/F/07_monthly.R",
+    "description": "RR per +1 deg C anomaly in month 0 before the birth month; lo=1.00073 hi=1.0107"
+  },
+  "F.m.anom.l1": {
+    "value": 1.00389422273039,
+    "display": "1.00 (95% CI 1.00, 1.01)",
+    "script": "models/F/07_monthly.R",
+    "description": "RR per +1 deg C anomaly in month 1 before the birth month; lo=0.998222 hi=1.0096"
+  },
+  "F.m.anom.l2": {
+    "value": 1.00692932827172,
+    "display": "1.01 (95% CI 1.00, 1.01)",
+    "script": "models/F/07_monthly.R",
+    "description": "RR per +1 deg C anomaly in month 2 before the birth month; lo=1.00242 hi=1.01146"
+  },
+  "F.m.anom.l3": {
+    "value": 1.00030053601485,
+    "display": "1.00 (95% CI 1.00, 1.01)",
+    "script": "models/F/07_monthly.R",
+    "description": "RR per +1 deg C anomaly in month 3 before the birth month; lo=0.995511 hi=1.00511"
+  },
+  "F.m.anom.l4": {
+    "value": 1.00239731565368,
+    "display": "1.00 (95% CI 1.00, 1.01)",
+    "script": "models/F/07_monthly.R",
+    "description": "RR per +1 deg C anomaly in month 4 before the birth month; lo=0.997681 hi=1.00714"
+  },
+  "F.m.anom.l5": {
+    "value": 1.00619799975121,
+    "display": "1.01 (95% CI 1.00, 1.01)",
+    "script": "models/F/07_monthly.R",
+    "description": "RR per +1 deg C anomaly in month 5 before the birth month; lo=1.00123 hi=1.01119"
+  },
+  "F.m.anom.l6": {
+    "value": 1.00560211476961,
+    "display": "1.01 (95% CI 1.00, 1.01)",
+    "script": "models/F/07_monthly.R",
+    "description": "RR per +1 deg C anomaly in month 6 before the birth month; lo=1.00026 hi=1.01098"
+  },
+  "F.m.anom.l7": {
+    "value": 1.00827190713794,
+    "display": "1.01 (95% CI 1.00, 1.01)",
+    "script": "models/F/07_monthly.R",
+    "description": "RR per +1 deg C anomaly in month 7 before the birth month; lo=1.00281 hi=1.01376"
+  },
+  "F.m.anom.l8": {
+    "value": 1.00571891255117,
+    "display": "1.01 (95% CI 1.00, 1.01)",
+    "script": "models/F/07_monthly.R",
+    "description": "RR per +1 deg C anomaly in month 8 before the birth month; lo=1.00053 hi=1.01093"
+  },
+  "F.m.anom.l9": {
+    "value": 1.006277958553,
+    "display": "1.01 (95% CI 1.00, 1.01)",
+    "script": "models/F/07_monthly.R",
+    "description": "RR per +1 deg C anomaly in month 9 before the birth month; lo=1.00029 hi=1.01231"
+  },
+  "F.m.anom.m0_9": {
+    "value": 1.05246575914778,
+    "display": "1.05 (95% CI 1.02, 1.09)",
+    "script": "models/F/07_monthly.R",
+    "description": "cumulative RR per +1 deg C anomaly sustained over the birth month and the nine months before it; lo=1.02055 hi=1.08538"
+  },
+  "F.m.anom.m0_9.per_sd": {
+    "value": 1.02124539721927,
+    "display": "1.02 (95% CI 1.01, 1.03)",
+    "script": "models/F/07_monthly.R",
+    "description": "cumulative anomaly RR per within-year-month SD, the birth month and the nine months before it; lo=1.0084 hi=1.03426"
+  },
+  "F.m.anom.m1_3": {
+    "value": 1.01115433234128,
+    "display": "1.01 (95% CI 1.00, 1.02)",
+    "script": "models/F/07_monthly.R",
+    "description": "cumulative RR per +1 deg C anomaly sustained over months 1-3 before the birth month; lo=1.00085 hi=1.02157"
+  },
+  "F.m.anom.m1_3.per_sd": {
+    "value": 1.00678107616606,
+    "display": "1.01 (95% CI 1.00, 1.01)",
+    "script": "models/F/07_monthly.R",
+    "description": "cumulative anomaly RR per within-year-month SD, months 1-3 before the birth month; lo=1.00052 hi=1.01308"
+  },
+  "F.m.anom.m4_6": {
+    "value": 1.01426052391908,
+    "display": "1.01 (95% CI 1.00, 1.03)",
+    "script": "models/F/07_monthly.R",
+    "description": "cumulative RR per +1 deg C anomaly sustained over months 4-6; lo=1.00352 hi=1.02512"
+  },
+  "F.m.anom.m7_9": {
+    "value": 1.02040421532887,
+    "display": "1.02 (95% CI 1.01, 1.03)",
+    "script": "models/F/07_monthly.R",
+    "description": "cumulative RR per +1 deg C anomaly sustained over months 7-9; lo=1.00746 hi=1.03351"
+  },
+  "F.m.def.l0": {
+    "value": 0.996411882603967,
+    "display": "1.00 (95% CI 0.99, 1.00)",
+    "script": "models/F/07_monthly.R",
+    "description": "RR per one SPI unit more deficit in month 0 before the birth month; lo=0.98935 hi=1.00352"
+  },
+  "F.m.def.l1": {
+    "value": 0.991412852199909,
+    "display": "0.99 (95% CI 0.98, 1.00)",
+    "script": "models/F/07_monthly.R",
+    "description": "RR per one SPI unit more deficit in month 1 before the birth month; lo=0.984871 hi=0.997999"
+  },
+  "F.m.def.l2": {
+    "value": 0.992988330782069,
+    "display": "0.99 (95% CI 0.99, 1.00)",
+    "script": "models/F/07_monthly.R",
+    "description": "RR per one SPI unit more deficit in month 2 before the birth month; lo=0.986778 hi=0.999238"
+  },
+  "F.m.def.l3": {
+    "value": 1.00058088715132,
+    "display": "1.00 (95% CI 0.99, 1.01)",
+    "script": "models/F/07_monthly.R",
+    "description": "RR per one SPI unit more deficit in month 3 before the birth month; lo=0.99445 hi=1.00675"
+  },
+  "F.m.def.l4": {
+    "value": 0.994218847905471,
+    "display": "0.99 (95% CI 0.99, 1.00)",
+    "script": "models/F/07_monthly.R",
+    "description": "RR per one SPI unit more deficit in month 4 before the birth month; lo=0.987055 hi=1.00143"
+  },
+  "F.m.def.l5": {
+    "value": 0.999234535756107,
+    "display": "1.00 (95% CI 0.99, 1.01)",
+    "script": "models/F/07_monthly.R",
+    "description": "RR per one SPI unit more deficit in month 5 before the birth month; lo=0.991538 hi=1.00699"
+  },
+  "F.m.def.l6": {
+    "value": 0.995895568317074,
+    "display": "1.00 (95% CI 0.99, 1.00)",
+    "script": "models/F/07_monthly.R",
+    "description": "RR per one SPI unit more deficit in month 6 before the birth month; lo=0.98884 hi=1.003"
+  },
+  "F.m.def.l7": {
+    "value": 1.00001150927901,
+    "display": "1.00 (95% CI 0.99, 1.01)",
+    "script": "models/F/07_monthly.R",
+    "description": "RR per one SPI unit more deficit in month 7 before the birth month; lo=0.993589 hi=1.00648"
+  },
+  "F.m.def.l8": {
+    "value": 0.996221414253973,
+    "display": "1.00 (95% CI 0.99, 1.00)",
+    "script": "models/F/07_monthly.R",
+    "description": "RR per one SPI unit more deficit in month 8 before the birth month; lo=0.989355 hi=1.00314"
+  },
+  "F.m.def.l9": {
+    "value": 0.997208422923828,
+    "display": "1.00 (95% CI 0.99, 1.00)",
+    "script": "models/F/07_monthly.R",
+    "description": "RR per one SPI unit more deficit in month 9 before the birth month; lo=0.990571 hi=1.00389"
+  },
+  "F.m.def.m0_9": {
+    "value": 0.964716768272959,
+    "display": "0.96 (95% CI 0.92, 1.01)",
+    "script": "models/F/07_monthly.R",
+    "description": "cumulative RR per one SPI unit more deficit sustained over the birth month and the nine months before it; lo=0.91975 hi=1.01188"
+  },
+  "F.m.def.m1_3": {
+    "value": 0.985033254196175,
+    "display": "0.99 (95% CI 0.97, 1.00)",
+    "script": "models/F/07_monthly.R",
+    "description": "cumulative RR per one SPI unit more deficit sustained over months 1-3 before the birth month; lo=0.970399 hi=0.999889"
+  },
+  "F.m.def.m4_6": {
+    "value": 0.989380229220185,
+    "display": "0.99 (95% CI 0.97, 1.01)",
+    "script": "models/F/07_monthly.R",
+    "description": "cumulative RR per one SPI unit more deficit sustained over months 4-6; lo=0.971178 hi=1.00792"
+  },
+  "F.m.def.m7_9": {
+    "value": 0.993451819173725,
+    "display": "0.99 (95% CI 0.98, 1.01)",
+    "script": "models/F/07_monthly.R",
+    "description": "cumulative RR per one SPI unit more deficit sustained over months 7-9; lo=0.976991 hi=1.01019"
+  },
+  "F.m.desc.births": {
+    "value": 164764514,
+    "display": "164,764,514",
+    "script": "models/F/07_monthly.R",
+    "description": "total births in analysed unit-months"
+  },
+  "F.m.desc.rate": {
+    "value": 13.8519208086275,
+    "display": "13.9",
+    "script": "models/F/07_monthly.R",
+    "description": "stillbirths per 1,000 total births"
+  },
+  "F.m.desc.sd_m0_9": {
+    "value": 0.411118618036557,
+    "display": "0.41",
+    "script": "models/F/07_monthly.R",
+    "description": "within-year-month SD of the months 0-9 mean anomaly (deg C)"
+  },
+  "F.m.desc.sd_m1_3": {
+    "value": 0.609252954708726,
+    "display": "0.61",
+    "script": "models/F/07_monthly.R",
+    "description": "within-year-month SD of the months 1-3 mean anomaly (deg C)"
+  },
+  "F.m.desc.stillbirths": {
+    "value": 2282305,
+    "display": "2,282,305",
+    "script": "models/F/07_monthly.R",
+    "description": "stillbirths in analysed unit-months"
+  },
+  "F.m.enso.en": {
+    "value": 0.99840998718804,
+    "display": "1.00 (95% CI 0.99, 1.01)",
+    "script": "models/F/07_monthly.R",
+    "description": "RR per +1 deg C of the El Nino part of the ONI, pregnancy mean; lo=0.989084 hi=1.00782"
+  },
+  "F.m.enso.ln": {
+    "value": 1.02263939927556,
+    "display": "1.02 (95% CI 0.99, 1.06)",
+    "script": "models/F/07_monthly.R",
+    "description": "RR per 1 deg C of the La Nina part (cooler), pregnancy mean; lo=0.987775 hi=1.05873"
+  },
+  "F.m.enso.n": {
+    "value": 60499,
+    "display": "60,499",
+    "script": "models/F/07_monthly.R",
+    "description": "unit-months, El Nino model"
+  },
+  "F.m.evalue.m0_9": {
+    "value": 1.16854361215169,
+    "display": "1.17 (1.10)",
+    "script": "models/F/07_monthly.R",
+    "description": "E-value for the per-SD anomaly RR (estimate (CI limit)), the birth month and the nine months before it"
+  },
+  "F.m.evalue.m1_3": {
+    "value": 1.08940709603895,
+    "display": "1.09 (1.02)",
+    "script": "models/F/07_monthly.R",
+    "description": "E-value for the per-SD anomaly RR (estimate (CI limit)), months 1-3 before the birth month"
+  },
+  "F.m.flow.denom": {
+    "value": 333,
+    "display": "333",
+    "script": "models/F/07_monthly.R",
+    "description": "unit-months: denom"
+  },
+  "F.m.flow.eligible": {
+    "value": 61357,
+    "display": "61,357",
+    "script": "models/F/07_monthly.R",
+    "description": "unit-months: eligible"
+  },
+  "F.m.flow.exposure": {
+    "value": 855,
+    "display": "855",
+    "script": "models/F/07_monthly.R",
+    "description": "unit-months: exposure"
+  },
+  "F.m.flow.gate": {
+    "value": 0,
+    "display": "0",
+    "script": "models/F/07_monthly.R",
+    "description": "unit-months: gate"
+  },
+  "F.m.flow.included": {
+    "value": 60502,
+    "display": "60,502",
+    "script": "models/F/07_monthly.R",
+    "description": "unit-months: included"
+  },
+  "F.m.flow.loss_share": {
+    "value": 0.0306496835696547,
+    "display": "3.1%",
+    "script": "models/F/07_monthly.R",
+    "description": "share of panel unit-months not analysed"
+  },
+  "F.m.flow.outcome": {
+    "value": 725,
+    "display": "725",
+    "script": "models/F/07_monthly.R",
+    "description": "unit-months: outcome"
+  },
+  "F.m.flow.panel": {
+    "value": 62415,
+    "display": "62,415",
+    "script": "models/F/07_monthly.R",
+    "description": "unit-months: panel"
+  },
+  "F.m.flow.units": {
+    "value": 653,
+    "display": "653",
+    "script": "models/F/07_monthly.R",
+    "description": "link units analysed"
+  },
+  "F.m.n": {
+    "value": 60499,
+    "display": "60,499",
+    "script": "models/F/07_monthly.R",
+    "description": "unit-months in the primary model"
+  },
+  "F.m.persist.lag1": {
+    "value": 0.3044153128771,
+    "display": "0.30",
+    "script": "models/F/07_monthly.R",
+    "description": "within-unit correlation of monthly anomaly residuals 1 month(s) apart (year-month and state x calendar-month removed)"
+  },
+  "F.m.persist.lag2": {
+    "value": 0.133062843469345,
+    "display": "0.13",
+    "script": "models/F/07_monthly.R",
+    "description": "within-unit correlation of monthly anomaly residuals 2 month(s) apart (year-month and state x calendar-month removed)"
+  },
+  "F.m.persist.lag3": {
+    "value": 0.126302091779558,
+    "display": "0.13",
+    "script": "models/F/07_monthly.R",
+    "description": "within-unit correlation of monthly anomaly residuals 3 month(s) apart (year-month and state x calendar-month removed)"
+  },
+  "F.m.placebo.anom_p1": {
+    "value": 1.00866569459337,
+    "display": "1.01 (95% CI 1.00, 1.01)",
+    "script": "models/F/07_monthly.R",
+    "description": "post-birth placebo RR: anom_p1; lo=1.00371 hi=1.01365"
+  },
+  "F.m.placebo.anom_p12": {
+    "value": 1.01252119869177,
+    "display": "1.01 (95% CI 1.00, 1.02)",
+    "script": "models/F/07_monthly.R",
+    "description": "post-birth anomaly, months +1 and +2 together (per +1 deg C sustained); lo=1.00391 hi=1.0212"
+  },
+  "F.m.placebo.anom_p2": {
+    "value": 1.00382238051622,
+    "display": "1.00 (95% CI 1.00, 1.01)",
+    "script": "models/F/07_monthly.R",
+    "description": "post-birth placebo RR: anom_p2; lo=0.998558 hi=1.00911"
+  },
+  "F.m.placebo.dd_p1": {
+    "value": 0.998711007047149,
+    "display": "1.00 (95% CI 0.99, 1.00)",
+    "script": "models/F/07_monthly.R",
+    "description": "post-birth placebo RR: dd_p1; lo=0.992802 hi=1.00466"
+  },
+  "F.m.placebo.dd_p2": {
+    "value": 0.99544725444123,
+    "display": "1.00 (95% CI 0.99, 1.00)",
+    "script": "models/F/07_monthly.R",
+    "description": "post-birth placebo RR: dd_p2; lo=0.989222 hi=1.00171"
+  },
+  "F.m.rule.placebo_similar": {
+    "value": true,
+    "display": "similar",
+    "script": "models/F/07_monthly.R",
+    "description": "plan section 4: months 1-3 anomaly RR and post-birth anomaly RR (months +1,+2) of similar size (each CI covers the other's estimate)"
+  },
+  "F.m.season_birth.monsoon.m0_9": {
+    "value": 1.04846241942682,
+    "display": "1.05 (95% CI 1.01, 1.09)",
+    "script": "models/F/07_monthly.R",
+    "description": "births in monsoon (June-September): cumulative anomaly RR months 0-9; lo=1.00567 hi=1.09308"
+  },
+  "F.m.season_birth.monsoon.m1_3": {
+    "value": 0.973868429974111,
+    "display": "0.97 (95% CI 0.96, 0.99)",
+    "script": "models/F/07_monthly.R",
+    "description": "births in monsoon (June-September): cumulative anomaly RR months 1-3; lo=0.955548 hi=0.99254"
+  },
+  "F.m.season_birth.monsoon.n": {
+    "value": 20314,
+    "display": "20,314",
+    "script": "models/F/07_monthly.R",
+    "description": "unit-months, births in monsoon (June-September)"
+  },
+  "F.m.season_birth.postmonsoon.m0_9": {
+    "value": 1.01362622213332,
+    "display": "1.01 (95% CI 0.96, 1.07)",
+    "script": "models/F/07_monthly.R",
+    "description": "births in post-monsoon (October-November): cumulative anomaly RR months 0-9; lo=0.960156 hi=1.07007"
+  },
+  "F.m.season_birth.postmonsoon.m1_3": {
+    "value": 1.01307666716165,
+    "display": "1.01 (95% CI 0.98, 1.05)",
+    "script": "models/F/07_monthly.R",
+    "description": "births in post-monsoon (October-November): cumulative anomaly RR months 1-3; lo=0.976432 hi=1.0511"
+  },
+  "F.m.season_birth.postmonsoon.n": {
+    "value": 10226,
+    "display": "10,226",
+    "script": "models/F/07_monthly.R",
+    "description": "unit-months, births in post-monsoon (October-November)"
+  },
+  "F.m.season_birth.summer.m0_9": {
+    "value": 1.07964185348182,
+    "display": "1.08 (95% CI 1.04, 1.12)",
+    "script": "models/F/07_monthly.R",
+    "description": "births in pre-monsoon summer (March-May): cumulative anomaly RR months 0-9; lo=1.04358 hi=1.11695"
+  },
+  "F.m.season_birth.summer.m1_3": {
+    "value": 1.03854595714074,
+    "display": "1.04 (95% CI 1.02, 1.06)",
+    "script": "models/F/07_monthly.R",
+    "description": "births in pre-monsoon summer (March-May): cumulative anomaly RR months 1-3; lo=1.01887 hi=1.0586"
+  },
+  "F.m.season_birth.summer.n": {
+    "value": 14597,
+    "display": "14,597",
+    "script": "models/F/07_monthly.R",
+    "description": "unit-months, births in pre-monsoon summer (March-May)"
+  },
+  "F.m.season_birth.winter.m0_9": {
+    "value": 0.995112009304587,
+    "display": "1.00 (95% CI 0.96, 1.03)",
+    "script": "models/F/07_monthly.R",
+    "description": "births in winter (December-February): cumulative anomaly RR months 0-9; lo=0.95765 hi=1.03404"
+  },
+  "F.m.season_birth.winter.m1_3": {
+    "value": 1.0242740112984,
+    "display": "1.02 (95% CI 1.00, 1.04)",
+    "script": "models/F/07_monthly.R",
+    "description": "births in winter (December-February): cumulative anomaly RR months 1-3; lo=1.00452 hi=1.04442"
+  },
+  "F.m.season_birth.winter.n": {
+    "value": 15349,
+    "display": "15,349",
+    "script": "models/F/07_monthly.R",
+    "description": "unit-months, births in winter (December-February)"
+  },
+  "F.m.season_exp.monsoon.m1_3": {
+    "value": 0.990788173364778,
+    "display": "0.99 (95% CI 0.98, 1.00)",
+    "script": "models/F/07_monthly.R",
+    "description": "RR per +1 deg C anomaly occurring in monsoon (June-September), months 1-3 before the birth month; lo=0.982814 hi=0.998827"
+  },
+  "F.m.season_exp.monsoon.m1_9": {
+    "value": 0.971093703769535,
+    "display": "0.97 (95% CI 0.95, 0.99)",
+    "script": "models/F/07_monthly.R",
+    "description": "RR per +1 deg C anomaly occurring in monsoon (June-September), summed over months 1-9; lo=0.954777 hi=0.987689"
+  },
+  "F.m.season_exp.monsoon.m4_6": {
+    "value": 0.988814674113824,
+    "display": "0.99 (95% CI 0.98, 1.00)",
+    "script": "models/F/07_monthly.R",
+    "description": "RR per +1 deg C anomaly occurring in monsoon (June-September), months 4-6; lo=0.981833 hi=0.995846"
+  },
+  "F.m.season_exp.monsoon.m7_9": {
+    "value": 0.991209422005171,
+    "display": "0.99 (95% CI 0.99, 1.00)",
+    "script": "models/F/07_monthly.R",
+    "description": "RR per +1 deg C anomaly occurring in monsoon (June-September), months 7-9; lo=0.985435 hi=0.997018"
+  },
+  "F.m.season_exp.postmonsoon.m1_3": {
+    "value": 1.00559416292646,
+    "display": "1.01 (95% CI 1.00, 1.01)",
+    "script": "models/F/07_monthly.R",
+    "description": "RR per +1 deg C anomaly occurring in post-monsoon (October-November), months 1-3 before the birth month; lo=0.99724 hi=1.01402"
+  },
+  "F.m.season_exp.postmonsoon.m1_9": {
+    "value": 1.02499642383749,
+    "display": "1.02 (95% CI 1.00, 1.05)",
+    "script": "models/F/07_monthly.R",
+    "description": "RR per +1 deg C anomaly occurring in post-monsoon (October-November), summed over months 1-9; lo=1.00194 hi=1.04859"
+  },
+  "F.m.season_exp.postmonsoon.m4_6": {
+    "value": 1.00475790610804,
+    "display": "1.00 (95% CI 1.00, 1.01)",
+    "script": "models/F/07_monthly.R",
+    "description": "RR per +1 deg C anomaly occurring in post-monsoon (October-November), months 4-6; lo=0.995501 hi=1.0141"
+  },
+  "F.m.season_exp.postmonsoon.m7_9": {
+    "value": 1.01446758379831,
+    "display": "1.01 (95% CI 1.00, 1.03)",
+    "script": "models/F/07_monthly.R",
+    "description": "RR per +1 deg C anomaly occurring in post-monsoon (October-November), months 7-9; lo=1.00308 hi=1.02598"
+  },
+  "F.m.season_exp.summer.m1_3": {
+    "value": 0.989423678696481,
+    "display": "0.99 (95% CI 0.98, 1.00)",
+    "script": "models/F/07_monthly.R",
+    "description": "RR per +1 deg C anomaly occurring in pre-monsoon summer (March-May), months 1-3 before the birth month; lo=0.982382 hi=0.996516"
+  },
+  "F.m.season_exp.summer.m1_9": {
+    "value": 0.975609332077685,
+    "display": "0.98 (95% CI 0.96, 0.99)",
+    "script": "models/F/07_monthly.R",
+    "description": "RR per +1 deg C anomaly occurring in pre-monsoon summer (March-May), summed over months 1-9; lo=0.958527 hi=0.992996"
+  },
+  "F.m.season_exp.summer.m4_6": {
+    "value": 0.991414984574815,
+    "display": "0.99 (95% CI 0.98, 1.00)",
+    "script": "models/F/07_monthly.R",
+    "description": "RR per +1 deg C anomaly occurring in pre-monsoon summer (March-May), months 4-6; lo=0.984817 hi=0.998058"
+  },
+  "F.m.season_exp.summer.m7_9": {
+    "value": 0.994576440727053,
+    "display": "0.99 (95% CI 0.99, 1.00)",
+    "script": "models/F/07_monthly.R",
+    "description": "RR per +1 deg C anomaly occurring in pre-monsoon summer (March-May), months 7-9; lo=0.988314 hi=1.00088"
+  },
+  "F.m.season_exp.winter.m1_3": {
+    "value": 1.02497916620873,
+    "display": "1.02 (95% CI 1.02, 1.03)",
+    "script": "models/F/07_monthly.R",
+    "description": "RR per +1 deg C anomaly occurring in winter (December-February), months 1-3 before the birth month; lo=1.01734 hi=1.03268"
+  },
+  "F.m.season_exp.winter.m1_9": {
+    "value": 1.07808913630519,
+    "display": "1.08 (95% CI 1.05, 1.11)",
+    "script": "models/F/07_monthly.R",
+    "description": "RR per +1 deg C anomaly occurring in winter (December-February), summed over months 1-9; lo=1.05001 hi=1.10692"
+  },
+  "F.m.season_exp.winter.m4_6": {
+    "value": 1.02737844403834,
+    "display": "1.03 (95% CI 1.02, 1.04)",
+    "script": "models/F/07_monthly.R",
+    "description": "RR per +1 deg C anomaly occurring in winter (December-February), months 4-6; lo=1.0169 hi=1.03796"
+  },
+  "F.m.season_exp.winter.m7_9": {
+    "value": 1.02378599070533,
+    "display": "1.02 (95% CI 1.01, 1.04)",
+    "script": "models/F/07_monthly.R",
+    "description": "RR per +1 deg C anomaly occurring in winter (December-February), months 7-9; lo=1.0126 hi=1.03509"
+  },
+  "F.m.sens.cluster2.m0_9": {
+    "value": 1.05246575914778,
+    "display": "1.05 (95% CI 1.02, 1.09)",
+    "script": "models/F/07_monthly.R",
+    "description": "sensitivity cluster2: anomaly RR months 0-9, two-way clustered; lo=1.01545 hi=1.09083"
+  },
+  "F.m.sens.cluster2.m1_3": {
+    "value": 1.01115433234128,
+    "display": "1.01 (95% CI 0.99, 1.03)",
+    "script": "models/F/07_monthly.R",
+    "description": "sensitivity cluster2: anomaly RR months 1-3, two-way clustered; lo=0.994032 hi=1.02857"
+  },
+  "F.m.sens.dryclim.m0_9": {
+    "value": 1.05612282011759,
+    "display": "1.06 (95% CI 1.02, 1.09)",
+    "script": "models/F/07_monthly.R",
+    "description": "sensitivity dryclim : anomaly RR months 0-9 (1-9 without the birth month); lo=1.0232 hi=1.09011"
+  },
+  "F.m.sens.dryclim.m1_3": {
+    "value": 1.01242193419797,
+    "display": "1.01 (95% CI 1.00, 1.02)",
+    "script": "models/F/07_monthly.R",
+    "description": "sensitivity dryclim : anomaly RR months 1-3; lo=1.00178 hi=1.02318"
+  },
+  "F.m.sens.dryclim.n": {
+    "value": 56452,
+    "display": "56,452",
+    "script": "models/F/07_monthly.R",
+    "description": "sensitivity dryclim : unit-months"
+  },
+  "F.m.sens.dryclim.placebo": {
+    "value": 1.01393596000151,
+    "display": "1.01 (95% CI 1.01, 1.02)",
+    "script": "models/F/07_monthly.R",
+    "description": "sensitivity dryclim : post-birth anomaly RR months +1,+2; lo=1.00506 hi=1.02289"
+  },
+  "F.m.sens.inst090.m0_9": {
+    "value": 1.03553411772612,
+    "display": "1.04 (95% CI 0.99, 1.09)",
+    "script": "models/F/07_monthly.R",
+    "description": "sensitivity inst090 : anomaly RR months 0-9 (1-9 without the birth month); lo=0.988162 hi=1.08518"
+  },
+  "F.m.sens.inst090.m1_3": {
+    "value": 0.995252962806389,
+    "display": "1.00 (95% CI 0.98, 1.01)",
+    "script": "models/F/07_monthly.R",
+    "description": "sensitivity inst090 : anomaly RR months 1-3; lo=0.979719 hi=1.01103"
+  },
+  "F.m.sens.inst090.n": {
+    "value": 22680,
+    "display": "22,680",
+    "script": "models/F/07_monthly.R",
+    "description": "sensitivity inst090 : unit-months"
+  },
+  "F.m.sens.inst090.placebo": {
+    "value": 1.00574256390178,
+    "display": "1.01 (95% CI 0.99, 1.02)",
+    "script": "models/F/07_monthly.R",
+    "description": "sensitivity inst090 : post-birth anomaly RR months +1,+2; lo=0.991324 hi=1.02037"
+  },
+  "F.m.sens.ipw.m0_9": {
+    "value": 1.0557002827197,
+    "display": "1.06 (95% CI 1.02, 1.09)",
+    "script": "models/F/07_monthly.R",
+    "description": "sensitivity ipw : anomaly RR months 0-9 (1-9 without the birth month); lo=1.02324 hi=1.08919"
+  },
+  "F.m.sens.ipw.m1_3": {
+    "value": 1.01185719872049,
+    "display": "1.01 (95% CI 1.00, 1.02)",
+    "script": "models/F/07_monthly.R",
+    "description": "sensitivity ipw : anomaly RR months 1-3; lo=1.00138 hi=1.02244"
+  },
+  "F.m.sens.ipw.n": {
+    "value": 60499,
+    "display": "60,499",
+    "script": "models/F/07_monthly.R",
+    "description": "sensitivity ipw : unit-months"
+  },
+  "F.m.sens.ipw.placebo": {
+    "value": 1.01277598389695,
+    "display": "1.01 (95% CI 1.00, 1.02)",
+    "script": "models/F/07_monthly.R",
+    "description": "sensitivity ipw : post-birth anomaly RR months +1,+2; lo=1.00408 hi=1.02155"
+  },
+  "F.m.sens.negbin.m0_9": {
+    "value": 1.05142726612404,
+    "display": "1.05 (95% CI 1.03, 1.08)",
+    "script": "models/F/07_monthly.R",
+    "description": "sensitivity negbin : anomaly RR months 0-9 (1-9 without the birth month); lo=1.02621 hi=1.07727"
+  },
+  "F.m.sens.negbin.m1_3": {
+    "value": 1.01207352567442,
+    "display": "1.01 (95% CI 1.00, 1.02)",
+    "script": "models/F/07_monthly.R",
+    "description": "sensitivity negbin : anomaly RR months 1-3; lo=1.00334 hi=1.02088"
+  },
+  "F.m.sens.negbin.n": {
+    "value": 60499,
+    "display": "60,499",
+    "script": "models/F/07_monthly.R",
+    "description": "sensitivity negbin : unit-months"
+  },
+  "F.m.sens.negbin.placebo": {
+    "value": 1.00747359251309,
+    "display": "1.01 (95% CI 1.00, 1.01)",
+    "script": "models/F/07_monthly.R",
+    "description": "sensitivity negbin : post-birth anomaly RR months +1,+2; lo=1.00001 hi=1.01499"
+  },
+  "F.m.sens.no_birth_month.m0_9": {
+    "value": 1.04815125639902,
+    "display": "1.05 (95% CI 1.02, 1.08)",
+    "script": "models/F/07_monthly.R",
+    "description": "sensitivity no_birth_month : anomaly RR months 0-9 (1-9 without the birth month); lo=1.01829 hi=1.07889"
+  },
+  "F.m.sens.no_birth_month.m1_3": {
+    "value": 1.01281112657714,
+    "display": "1.01 (95% CI 1.00, 1.02)",
+    "script": "models/F/07_monthly.R",
+    "description": "sensitivity no_birth_month : anomaly RR months 1-3; lo=1.00185 hi=1.02389"
+  },
+  "F.m.sens.no_birth_month.n": {
+    "value": 60499,
+    "display": "60,499",
+    "script": "models/F/07_monthly.R",
+    "description": "sensitivity no_birth_month : unit-months"
+  },
+  "F.m.sens.no_birth_month.placebo": {
+    "value": 1.01369804019624,
+    "display": "1.01 (95% CI 1.00, 1.02)",
+    "script": "models/F/07_monthly.R",
+    "description": "sensitivity no_birth_month : post-birth anomaly RR months +1,+2; lo=1.00466 hi=1.02282"
+  },
+  "F.m.sens.trend.m0_9": {
+    "value": 1.00304401188989,
+    "display": "1.00 (95% CI 0.98, 1.03)",
+    "script": "models/F/07_monthly.R",
+    "description": "sensitivity trend : anomaly RR months 0-9 (1-9 without the birth month); lo=0.980507 hi=1.0261"
+  },
+  "F.m.sens.trend.m1_3": {
+    "value": 1.00226219281968,
+    "display": "1.00 (95% CI 0.99, 1.01)",
+    "script": "models/F/07_monthly.R",
+    "description": "sensitivity trend : anomaly RR months 1-3; lo=0.993377 hi=1.01123"
+  },
+  "F.m.sens.trend.n": {
+    "value": 60499,
+    "display": "60,499",
+    "script": "models/F/07_monthly.R",
+    "description": "sensitivity trend : unit-months"
+  },
+  "F.m.sens.trend.placebo": {
+    "value": 1.00897306304389,
+    "display": "1.01 (95% CI 1.00, 1.02)",
+    "script": "models/F/07_monthly.R",
+    "description": "sensitivity trend : post-birth anomaly RR months +1,+2; lo=1.00122 hi=1.01678"
+  },
+  "F.m.shape.aic_diff": {
+    "value": 358.017866466194,
+    "display": "358.0",
+    "script": "models/F/07_monthly.R",
+    "description": "AIC of the linear months 1-3 mean-anomaly model minus AIC of the spline model (> 0 favours the spline)"
+  },
+  "F.m.shape.rr_p05": {
+    "value": 0.94900169508937,
+    "display": "0.95 (95% CI 0.93, 0.97)",
+    "script": "models/F/07_monthly.R",
+    "description": "spline RR at the 5th percentile of the months 1-3 mean anomaly (-1.11 deg C) vs 0; lo=0.927383 hi=0.971124"
+  },
+  "F.m.shape.rr_p95": {
+    "value": 0.990108463001291,
+    "display": "0.99 (95% CI 0.97, 1.01)",
+    "script": "models/F/07_monthly.R",
+    "description": "spline RR at the 95th percentile of the months 1-3 mean anomaly (1.57 deg C) vs 0; lo=0.968623 hi=1.01207"
+  }
+}
