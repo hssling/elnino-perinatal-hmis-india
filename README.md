@@ -4,6 +4,8 @@ Code, every reported number and the aggregate data of a pre-specified link-unit-
 
 Repository: https://github.com/hssling/elnino-perinatal-hmis-india
 
+**Version 1.2.2 (December 2026)** adds the additional analyses of amendment 4 of the monthly plan, fixed before any of them was run: placebo months +3 and +4 (columns `anom_p3`, `anom_p4`, `def_p3`, `def_p4` and the birth-month `spi1_l0` added to the monthly exposure table; existing columns unchanged), a per-month comparison before and after birth, state-by-financial-year fixed effects, fits by HMIS format period and by institutional delivery, negative binomial model comparisons, clustering by unit and year-month and by state, and a simulation of the design's power for an acute effect in the week before delivery (`models/F/09_revision.R`; keys `F.m.rv.*` in `papers/F/rework_2026-12/results_revision.json`; simulation summary `papers/F/rework_2026-12/output/rv_simulation.csv`; run from `models/` with `Rscript F/09_revision.R --sims=200`).
+
 **Version 1.2.1 (December 2026)** adds the births-recorded test fixed in amendment 3 of the monthly plan before it was run (`models/F/08_reporting.R`; keys `F.m.rep.*` in `papers/F/rework_2026-12/results_reporting.json`; run from `models/` with `Rscript F/08_reporting.R`).
 
 **Version 1.2.0 (December 2026)** adds a monthly distributed-lag analysis of stillbirth, fixed with two dated amendments in `papers/F/rework_2026-12/analysis_plan_monthly.md` before any monthly model was fitted (see the timeline below): the monthly temperature anomaly and the rainfall deficit min(SPI-1, 0) in the birth month and each of the nine months before it, with the two months after birth as a placebo (`pipeline/hmis/perinatal_monthly.py`; climate-only table `data/derived/hmis/perinatal_monthly_exposure.csv.gz`); Poisson models with unit, year-month and state-by-calendar-month fixed effects; the anomaly by the season in which it occurred; spline shapes; persistence of anomalies; sensitivity analyses; and El Niño as a supplementary model (`models/F/07_monthly.R`; keys `F.m.*` in `papers/F/rework_2026-12/results_monthly.json`; tables in `papers/F/rework_2026-12/output/`). Run: `python -m pipeline.hmis.perinatal_monthly`, then from `models/`, `Rscript F/07_monthly.R`. Earlier versions are unchanged in their archives.
@@ -36,6 +38,7 @@ Timeline, from the history of the author's working repository (first commit of e
 | Monthly exposure table (`data/derived/hmis/perinatal_monthly_exposure.csv.gz`) | `data/derived/hmis/perinatal_monthly_exposure.csv.gz` | 2026-12-03 18:07 (`6beb218`) |
 | Monthly distributed-lag model (`models/F/07_monthly.R`) | `models/F/07_monthly.R` | 2026-12-03 18:11 (`429160c`) |
 | Births-recorded test (`models/F/08_reporting.R`, plan amendment 3) | `models/F/08_reporting.R` | 2026-12-03 18:51 (`0f27bb5`) |
+| Additional analyses and simulation (`models/F/09_revision.R`, plan amendment 4) | `models/F/09_revision.R` | 2026-12-03 20:49 (`70f60de`) |
 
 **Differences from the author's working copies.** The copies here differ from the committed originals only in these ways:
 - local drive paths are replaced by repository-relative ones (`<repo>`);
@@ -56,8 +59,8 @@ docs/superpowers/specs/            2026-10-26-paper-f-perinatal-hmis-design.md
 models/                            .Rprofile, DESCRIPTION, renv.lock, setup.R
 models/D/R/                        contract.R
 models/E/R/                        common_e.R, monthly.R, power.R, secondary.R, verdicts.R
-models/F/                          11 files
-                                   # R analysis: run_all.R and steps 00-04
+models/F/                          12 files
+                                   # R analysis: run_all.R, steps 00-04, weekly (05), monthly (07), births recorded (08), additional analyses (09)
 models/F/R/                        8 files
                                    # helpers: perinatal panel, power, primary and secondary fits, verdicts, results
 models/F/output/                   16 files
@@ -73,10 +76,10 @@ papers/F/figures/data/             figure_1.csv, figure_2.csv, figure_3.csv, fig
                                    # figure data
 papers/F/output/                   9 files
                                    # aggregate outputs of models/F
-papers/F/rework_2026-12/           analysis_plan_monthly.md, results_monthly.json, results_reporting.json
+papers/F/rework_2026-12/           analysis_plan_monthly.md, results_monthly.json, results_reporting.json, results_revision.json
                                    # monthly distributed-lag analysis: plan with amendments, results, tables, figure script
 papers/F/rework_2026-12/figures/   make_figures.py
-papers/F/rework_2026-12/output/    6 files
+papers/F/rework_2026-12/output/    7 files
 papers/F/tables/                   make_tables.py, table1_crosswalk.md, table2_panel.md
                                    # descriptive tables and their data
 papers/F/tables/data/              table2.csv

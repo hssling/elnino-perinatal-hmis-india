@@ -89,6 +89,10 @@ def fig2() -> None:
             ax.vlines(x, l2, h2, color="0.55", lw=0.7)
             ax.plot(x, e2, "^", mfc="white", mec="0.35", ms=2.8)
     ax.axhline(1, color="0.5", lw=0.6, ls=(0, (3, 2)))
+    from matplotlib.lines import Line2D
+    ax.legend(handles=[Line2D([], [], marker="o", color="black", ls="", ms=4.2, label="Months 1–9"),
+                       Line2D([], [], marker="^", mfc="white", mec="0.35", ls="", ms=4, label="Months 1–3, 4–6, 7–9")],
+              loc="upper right", frameon=False, fontsize=7, handletextpad=0.3)
     ax.set_xticks(range(len(SEASONS)))
     ax.set_xticklabels([lab for _, lab in SEASONS], fontsize=7)
     ax.set_xlim(-0.4, len(SEASONS) - 0.4)
@@ -97,6 +101,18 @@ def fig2() -> None:
     ax.text(-0.16, 1.04, "a", transform=ax.transAxes, fontsize=10, fontweight="bold")
     ax = axes[1]
     sh = pd.read_csv(DIR / "output" / "m_shape.csv")
+    ex = pd.read_csv(DIR.parents[2] / "data" / "derived" / "hmis" / "perinatal_monthly_exposure.csv.gz",
+                     usecols=["anom_l1", "anom_l2", "anom_l3"])
+    w1 = ex.mean(axis=1)
+    w1 = w1[(w1 >= sh.x.min()) & (w1 <= sh.x.max())]
+    axh = ax.twinx()                                  # distribution of the exposure (histogram strip)
+    axh.hist(w1, bins=40, color="0.75", alpha=0.6)
+    axh.set_ylim(0, axh.get_ylim()[1] * 5)
+    axh.set_yticks([])
+    for s in ("top", "right"):
+        axh.spines[s].set_visible(False)
+    ax.set_zorder(axh.get_zorder() + 1)
+    ax.patch.set_visible(False)
     ax.fill_between(sh.x, sh.lo, sh.hi, color="0.85", lw=0)
     ax.plot(sh.x, sh.rr, color="black", lw=1.2)
     ax.axhline(1, color="0.5", lw=0.6, ls=(0, (3, 2)))

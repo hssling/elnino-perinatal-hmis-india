@@ -121,3 +121,28 @@ Pregnancy-mean El Niño and La Niña parts of the ONI (months 1–9), with link 
 - **Rule, fixed now:** if the months +1 and +2 anomaly RR for total births reported has a 95% CI excluding 1, the text will say that the number of births recorded for a month varies with the weather of the following months, consistent with a reporting mechanism for the placebo association. Otherwise it will say that total births recorded gave no evidence of this mechanism.
 - **Labelling:** the manuscript reports this as an additional analysis added after peer review of an earlier version.
 - **Code and outputs:** `models/F/08_reporting.R` writes keys `F.m.rep.*` to `papers/F/rework_2026-12/results_reporting.json`.
+
+## Amendment 4 (3 December 2026, after an independent double-blind review of the manuscript; additional analyses fixed before any of them was run)
+
+All are reported as additional analyses. Code: `models/F/09_revision.R`; keys `F.m.rv.*` in `papers/F/rework_2026-12/results_revision.json`.
+
+1. **Placebo decay.** Anomaly and deficit in months +3 and +4 are added to the primary model (exposure table extended; `dryclim_any` keeps its original 12-month definition). A real acute effect leaking into month +1 should give a +1 coefficient that is not matched at +3 and +4. A persistent non-causal factor should give coefficients at +3 and +4 too.
+2. **Like-for-like comparison.** The mean per-month log RR before birth (months 1–9) and after birth (months +1, +2), and their difference with a 95% CI, from the primary model. This replaces the window-sum comparison in the text.
+3. **Simulation of a known acute effect (power and placebo behaviour).**
+   - The stillbirth risk of each unit-month is set to its fitted value from a model with the primary fixed effects only, multiplied by exp(β × the centred mean anomaly of the last week before delivery). This is `heat_w40` of the weekly exposure table: days d − 7 to d − 1 for each day d of the birth month, averaged over the month.
+   - β = log(1.07) per +1 °C, the case-crossover estimate for the week before delivery in Kanner et al. 2020; and β = 0.
+   - 200 Poisson draws each (seed 20261203). The primary monthly model is fitted to each draw.
+   - Reported: the mean RR and the share of draws whose 95% CI excludes 1, for month 0, months 0–9, months 1–3, and the post-birth months +1 and +2.
+4. **Less aggressive time control.** State × financial-year fixed effects added to the primary model, an alternative to unit-specific linear trends. Pre-birth and placebo estimates are reported.
+5. **Stillbirth-specific recording.**
+   - The primary model is fitted separately before and after the April 2017 HMIS format change, and in units with and without near-universal institutional delivery.
+   - Placebo and months 1–3 estimates are reported.
+   - The births-recorded test (amendment 3) is reported to four decimals, with its 95% CI.
+6. **Season and rainfall.** The correlation of monthly anomaly and SPI-1 residuals (year-month and state × calendar-month means removed) is reported by calendar season, 2011–2020.
+7. **Model comparison under overdispersion.** The exposure-season model and the months 1–3 spline are compared with their linear counterparts by AIC from negative binomial fits.
+8. **Inference.**
+   - Months 1–3, months 0–9 and placebo estimates are reported with errors clustered two ways (unit and year-month) and by state.
+   - The months 0–9 SD of the window-mean anomaly is reported (already computed as `F.m.desc.sd_m0_9`).
+9. **Plausibility gate.** The primary model is refitted with stillbirth counts masked only by the plausibility check restored to their raw values (`sb_raw`). The number of counts affected is reported.
+
+**Deviation from amendment 4, item 9 (3 December 2026, recorded after the first run):** the raw values of stillbirth counts masked by the plausibility check are not retained after the panel stage (`sb` and `sb_raw` are both missing in `perinatal_unit_month.csv.gz` and the model table), so the restoration analysis could not be run without re-parsing the raw HMIS files. The manuscript instead reports the number masked: 242 of the primary-window stillbirth counts (0.4%).

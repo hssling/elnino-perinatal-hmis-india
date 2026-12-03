@@ -1,7 +1,7 @@
 cff-version: 1.2.0
 message: "If you use this code or data, please cite the paper (citation to follow on publication) and this repository."
 title: "El Niño and perinatal outcomes in India: HMIS link-unit-month panel, code, results contract and aggregate data"
-version: 1.2.1
+version: 1.2.2
 date-released: "2026-12-03"
 license: MIT
 repository-code: "https://github.com/hssling/elnino-perinatal-hmis-india"

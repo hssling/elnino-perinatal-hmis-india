@@ -1,0 +1,518 @@
+{
+  "F.m.rv.anom3.l0": {
+    "value": 1.00570072180418,
+    "display": "1.006 (95% CI 1.001, 1.011)",
+    "script": "models/F/09_revision.R",
+    "description": "month 0 anomaly RR, three decimals"
+  },
+  "F.m.rv.anom3.l1": {
+    "value": 1.00389422273039,
+    "display": "1.004 (95% CI 0.998, 1.010)",
+    "script": "models/F/09_revision.R",
+    "description": "month 1 anomaly RR, three decimals"
+  },
+  "F.m.rv.anom3.l2": {
+    "value": 1.00692932827172,
+    "display": "1.007 (95% CI 1.002, 1.011)",
+    "script": "models/F/09_revision.R",
+    "description": "month 2 anomaly RR, three decimals"
+  },
+  "F.m.rv.anom3.l3": {
+    "value": 1.00030053601485,
+    "display": "1.000 (95% CI 0.996, 1.005)",
+    "script": "models/F/09_revision.R",
+    "description": "month 3 anomaly RR, three decimals"
+  },
+  "F.m.rv.anom3.l4": {
+    "value": 1.00239731565368,
+    "display": "1.002 (95% CI 0.998, 1.007)",
+    "script": "models/F/09_revision.R",
+    "description": "month 4 anomaly RR, three decimals"
+  },
+  "F.m.rv.anom3.l5": {
+    "value": 1.00619799975121,
+    "display": "1.006 (95% CI 1.001, 1.011)",
+    "script": "models/F/09_revision.R",
+    "description": "month 5 anomaly RR, three decimals"
+  },
+  "F.m.rv.anom3.l6": {
+    "value": 1.00560211476961,
+    "display": "1.006 (95% CI 1.000, 1.011)",
+    "script": "models/F/09_revision.R",
+    "description": "month 6 anomaly RR, three decimals"
+  },
+  "F.m.rv.anom3.l7": {
+    "value": 1.00827190713794,
+    "display": "1.008 (95% CI 1.003, 1.014)",
+    "script": "models/F/09_revision.R",
+    "description": "month 7 anomaly RR, three decimals"
+  },
+  "F.m.rv.anom3.l8": {
+    "value": 1.00571891255117,
+    "display": "1.006 (95% CI 1.001, 1.011)",
+    "script": "models/F/09_revision.R",
+    "description": "month 8 anomaly RR, three decimals"
+  },
+  "F.m.rv.anom3.l9": {
+    "value": 1.006277958553,
+    "display": "1.006 (95% CI 1.000, 1.012)",
+    "script": "models/F/09_revision.R",
+    "description": "month 9 anomaly RR, three decimals"
+  },
+  "F.m.rv.cluster2.m0_9": {
+    "value": 1.05246575914778,
+    "display": "1.05 (95% CI 1.02, 1.09)",
+    "script": "models/F/09_revision.R",
+    "description": "months 0-9 anomaly RR, errors clustered by unit and year-month; lo=1.01545 hi=1.09083"
+  },
+  "F.m.rv.cluster2.m1_3": {
+    "value": 1.01115433234128,
+    "display": "1.01 (95% CI 0.99, 1.03)",
+    "script": "models/F/09_revision.R",
+    "description": "months 1-3 anomaly RR, errors clustered by unit and year-month; lo=0.994032 hi=1.02857"
+  },
+  "F.m.rv.cluster2.placebo": {
+    "value": 1.01252119869177,
+    "display": "1.01 (95% CI 1.00, 1.03)",
+    "script": "models/F/09_revision.R",
+    "description": "post-birth anomaly RR (months +1, +2), errors clustered by unit and year-month; lo=1.00005 hi=1.02515"
+  },
+  "F.m.rv.corr_spi.monsoon": {
+    "value": -0.472348398962858,
+    "display": "−0.47",
+    "script": "models/F/09_revision.R",
+    "description": "correlation of anomaly and SPI-1 residuals, monsoon (June-September)"
+  },
+  "F.m.rv.corr_spi.postmonsoon": {
+    "value": -0.439271827481278,
+    "display": "−0.44",
+    "script": "models/F/09_revision.R",
+    "description": "correlation of anomaly and SPI-1 residuals, post-monsoon (October-November)"
+  },
+  "F.m.rv.corr_spi.summer": {
+    "value": -0.445926092801179,
+    "display": "−0.45",
+    "script": "models/F/09_revision.R",
+    "description": "correlation of anomaly and SPI-1 residuals, pre-monsoon summer (March-May)"
+  },
+  "F.m.rv.corr_spi.winter": {
+    "value": -0.350099829069209,
+    "display": "−0.35",
+    "script": "models/F/09_revision.R",
+    "description": "correlation of anomaly and SPI-1 residuals, winter (December-February)"
+  },
+  "F.m.rv.decay.anom_p1": {
+    "value": 1.0084837583297,
+    "display": "1.0085 (95% CI 1.0038, 1.0132)",
+    "script": "models/F/09_revision.R",
+    "description": "RR per +1 deg C anomaly in month +1 after the birth month (model with months +1 to +4); lo=1.00375 hi=1.01324"
+  },
+  "F.m.rv.decay.anom_p2": {
+    "value": 1.00271055476939,
+    "display": "1.0027 (95% CI 0.9980, 1.0075)",
+    "script": "models/F/09_revision.R",
+    "description": "RR per +1 deg C anomaly in month +2 after the birth month (model with months +1 to +4); lo=0.997993 hi=1.00745"
+  },
+  "F.m.rv.decay.anom_p3": {
+    "value": 1.00428465154306,
+    "display": "1.0043 (95% CI 0.9990, 1.0096)",
+    "script": "models/F/09_revision.R",
+    "description": "RR per +1 deg C anomaly in month +3 after the birth month (model with months +1 to +4); lo=0.998987 hi=1.00961"
+  },
+  "F.m.rv.decay.anom_p4": {
+    "value": 1.00385451114039,
+    "display": "1.0039 (95% CI 0.9978, 1.0100)",
+    "script": "models/F/09_revision.R",
+    "description": "RR per +1 deg C anomaly in month +4 after the birth month (model with months +1 to +4); lo=0.997761 hi=1.00998"
+  },
+  "F.m.rv.decay.m1_3": {
+    "value": 1.01138412831123,
+    "display": "1.01 (95% CI 1.00, 1.02)",
+    "script": "models/F/09_revision.R",
+    "description": "months 1-3 anomaly RR in the model with months +1 to +4; lo=1.00102 hi=1.02186"
+  },
+  "F.m.rv.decay.n": {
+    "value": 60499,
+    "display": "60,499",
+    "script": "models/F/09_revision.R",
+    "description": "unit-months, model with months +1 to +4"
+  },
+  "F.m.rv.def3.l0": {
+    "value": 0.996411882603967,
+    "display": "0.996 (95% CI 0.989, 1.004)",
+    "script": "models/F/09_revision.R",
+    "description": "month 0 deficit RR, three decimals"
+  },
+  "F.m.rv.def3.l1": {
+    "value": 0.991412852199909,
+    "display": "0.991 (95% CI 0.985, 0.998)",
+    "script": "models/F/09_revision.R",
+    "description": "month 1 deficit RR, three decimals"
+  },
+  "F.m.rv.def3.l2": {
+    "value": 0.992988330782069,
+    "display": "0.993 (95% CI 0.987, 0.999)",
+    "script": "models/F/09_revision.R",
+    "description": "month 2 deficit RR, three decimals"
+  },
+  "F.m.rv.def3.l3": {
+    "value": 1.00058088715132,
+    "display": "1.001 (95% CI 0.994, 1.007)",
+    "script": "models/F/09_revision.R",
+    "description": "month 3 deficit RR, three decimals"
+  },
+  "F.m.rv.def3.l4": {
+    "value": 0.994218847905471,
+    "display": "0.994 (95% CI 0.987, 1.001)",
+    "script": "models/F/09_revision.R",
+    "description": "month 4 deficit RR, three decimals"
+  },
+  "F.m.rv.def3.l5": {
+    "value": 0.999234535756107,
+    "display": "0.999 (95% CI 0.992, 1.007)",
+    "script": "models/F/09_revision.R",
+    "description": "month 5 deficit RR, three decimals"
+  },
+  "F.m.rv.def3.l6": {
+    "value": 0.995895568317074,
+    "display": "0.996 (95% CI 0.989, 1.003)",
+    "script": "models/F/09_revision.R",
+    "description": "month 6 deficit RR, three decimals"
+  },
+  "F.m.rv.def3.l7": {
+    "value": 1.00001150927901,
+    "display": "1.000 (95% CI 0.994, 1.006)",
+    "script": "models/F/09_revision.R",
+    "description": "month 7 deficit RR, three decimals"
+  },
+  "F.m.rv.def3.l8": {
+    "value": 0.996221414253973,
+    "display": "0.996 (95% CI 0.989, 1.003)",
+    "script": "models/F/09_revision.R",
+    "description": "month 8 deficit RR, three decimals"
+  },
+  "F.m.rv.def3.l9": {
+    "value": 0.997208422923828,
+    "display": "0.997 (95% CI 0.991, 1.004)",
+    "script": "models/F/09_revision.R",
+    "description": "month 9 deficit RR, three decimals"
+  },
+  "F.m.rv.gate.n_masked": {
+    "value": 242,
+    "display": "242",
+    "script": "models/F/09_revision.R",
+    "description": "primary-window stillbirth counts masked by the plausibility check"
+  },
+  "F.m.rv.gate.share_masked": {
+    "value": 0.00387727309140431,
+    "display": "0.4%",
+    "script": "models/F/09_revision.R",
+    "description": "share of primary-window unit-months whose stillbirth count was masked by the plausibility check"
+  },
+  "F.m.rv.nb.aic_season_diff": {
+    "value": 310.522231340641,
+    "display": "310.5",
+    "script": "models/F/09_revision.R",
+    "description": "negative binomial AIC of the pooled model minus that of the exposure-season model (> 0 favours season-specific terms)"
+  },
+  "F.m.rv.nb.aic_shape_diff": {
+    "value": 56.1446911008097,
+    "display": "56.1",
+    "script": "models/F/09_revision.R",
+    "description": "negative binomial AIC of the linear months 1-3 model minus that of the spline model (> 0 favours the spline)"
+  },
+  "F.m.rv.nb.season.monsoon": {
+    "value": 0.973774460491156,
+    "display": "0.97 (95% CI 0.96, 0.99)",
+    "script": "models/F/09_revision.R",
+    "description": "negative binomial exposure-season model: monsoon anomalies, months 1-9; lo=0.959656 hi=0.9881"
+  },
+  "F.m.rv.nb.season.winter": {
+    "value": 1.06379403896473,
+    "display": "1.06 (95% CI 1.04, 1.08)",
+    "script": "models/F/09_revision.R",
+    "description": "negative binomial exposure-season model: winter anomalies, months 1-9; lo=1.0444 hi=1.08355"
+  },
+  "F.m.rv.p3.anom_p1": {
+    "value": 1.00866569459337,
+    "display": "1.009 (95% CI 1.004, 1.014)",
+    "script": "models/F/09_revision.R",
+    "description": "anom_p1 RR, three decimals"
+  },
+  "F.m.rv.p3.anom_p2": {
+    "value": 1.00382238051622,
+    "display": "1.004 (95% CI 0.999, 1.009)",
+    "script": "models/F/09_revision.R",
+    "description": "anom_p2 RR, three decimals"
+  },
+  "F.m.rv.p3.dd_p1": {
+    "value": 0.998711007047149,
+    "display": "0.999 (95% CI 0.993, 1.005)",
+    "script": "models/F/09_revision.R",
+    "description": "dd_p1 RR, three decimals"
+  },
+  "F.m.rv.p3.dd_p2": {
+    "value": 0.99544725444123,
+    "display": "0.995 (95% CI 0.989, 1.002)",
+    "script": "models/F/09_revision.R",
+    "description": "dd_p2 RR, three decimals"
+  },
+  "F.m.rv.permonth.diff": {
+    "value": 0.998829093110682,
+    "display": "0.9988 (95% CI 0.9951, 1.0026)",
+    "script": "models/F/09_revision.R",
+    "description": "ratio of the mean per-month RR before birth (months 1-9) to that after birth (months +1, +2); lo=0.995054 hi=1.00262"
+  },
+  "F.m.rv.permonth.post": {
+    "value": 1.0062411235344,
+    "display": "1.0062 (95% CI 1.0020, 1.0105)",
+    "script": "models/F/09_revision.R",
+    "description": "mean per-month RR per +1 deg C, months +1 and +2 after; lo=1.00196 hi=1.01055"
+  },
+  "F.m.rv.permonth.pre": {
+    "value": 1.00506290887054,
+    "display": "1.0051 (95% CI 1.0019, 1.0082)",
+    "script": "models/F/09_revision.R",
+    "description": "mean per-month RR per +1 deg C, months 1-9 before the birth month; lo=1.00192 hi=1.00821"
+  },
+  "F.m.rv.placebo.def_p12": {
+    "value": 0.994164129945319,
+    "display": "0.99 (95% CI 0.98, 1.00)",
+    "script": "models/F/09_revision.R",
+    "description": "post-birth rainfall deficit, months +1 and +2 together; lo=0.984032 hi=1.0044"
+  },
+  "F.m.rv.rep.lb.post": {
+    "value": 0.99928690271363,
+    "display": "0.9993 (95% CI 0.9953, 1.0033)",
+    "script": "models/F/09_revision.R",
+    "description": "RR of lb recorded per +1 deg C anomaly in months +1 and +2; lo=0.995264 hi=1.00333"
+  },
+  "F.m.rv.rep.tb.post": {
+    "value": 0.999455607848247,
+    "display": "0.9995 (95% CI 0.9955, 1.0035)",
+    "script": "models/F/09_revision.R",
+    "description": "RR of tb recorded per +1 deg C anomaly in months +1 and +2; lo=0.995474 hi=1.00345"
+  },
+  "F.m.rv.sim.acute.m0.mean_rr": {
+    "value": 1.06571058501273,
+    "display": "1.066",
+    "script": "models/F/09_revision.R",
+    "description": "simulation (acute; 200 draws): mean RR of m0"
+  },
+  "F.m.rv.sim.acute.m0.share": {
+    "value": 1,
+    "display": "100%",
+    "script": "models/F/09_revision.R",
+    "description": "simulation (acute; 200 draws): share of draws whose 95% CI for m0 excludes 1"
+  },
+  "F.m.rv.sim.acute.m0_9.mean_rr": {
+    "value": 1.07325257018483,
+    "display": "1.073",
+    "script": "models/F/09_revision.R",
+    "description": "simulation (acute; 200 draws): mean RR of m0_9"
+  },
+  "F.m.rv.sim.acute.m0_9.share": {
+    "value": 1,
+    "display": "100%",
+    "script": "models/F/09_revision.R",
+    "description": "simulation (acute; 200 draws): share of draws whose 95% CI for m0_9 excludes 1"
+  },
+  "F.m.rv.sim.acute.m1_3.mean_rr": {
+    "value": 1.0069833311566,
+    "display": "1.007",
+    "script": "models/F/09_revision.R",
+    "description": "simulation (acute; 200 draws): mean RR of m1_3"
+  },
+  "F.m.rv.sim.acute.m1_3.share": {
+    "value": 0.99,
+    "display": "99%",
+    "script": "models/F/09_revision.R",
+    "description": "simulation (acute; 200 draws): share of draws whose 95% CI for m1_3 excludes 1"
+  },
+  "F.m.rv.sim.acute.post.mean_rr": {
+    "value": 0.997159007234624,
+    "display": "0.997",
+    "script": "models/F/09_revision.R",
+    "description": "simulation (acute; 200 draws): mean RR of post"
+  },
+  "F.m.rv.sim.acute.post.share": {
+    "value": 0.565,
+    "display": "56%",
+    "script": "models/F/09_revision.R",
+    "description": "simulation (acute; 200 draws): share of draws whose 95% CI for post excludes 1"
+  },
+  "F.m.rv.sim.n": {
+    "value": 60499,
+    "display": "60,499",
+    "script": "models/F/09_revision.R",
+    "description": "unit-months in the simulation"
+  },
+  "F.m.rv.sim.n_draws": {
+    "value": 200,
+    "display": "200",
+    "script": "models/F/09_revision.R",
+    "description": "Poisson draws per simulation scenario"
+  },
+  "F.m.rv.sim.null.m0.mean_rr": {
+    "value": 0.999918729099186,
+    "display": "1.000",
+    "script": "models/F/09_revision.R",
+    "description": "simulation (null; 200 draws): mean RR of m0"
+  },
+  "F.m.rv.sim.null.m0.share": {
+    "value": 0.035,
+    "display": "4%",
+    "script": "models/F/09_revision.R",
+    "description": "simulation (null; 200 draws): share of draws whose 95% CI for m0 excludes 1"
+  },
+  "F.m.rv.sim.null.m0_9.mean_rr": {
+    "value": 0.999538516962742,
+    "display": "1.000",
+    "script": "models/F/09_revision.R",
+    "description": "simulation (null; 200 draws): mean RR of m0_9"
+  },
+  "F.m.rv.sim.null.m0_9.share": {
+    "value": 0.045,
+    "display": "4%",
+    "script": "models/F/09_revision.R",
+    "description": "simulation (null; 200 draws): share of draws whose 95% CI for m0_9 excludes 1"
+  },
+  "F.m.rv.sim.null.m1_3.mean_rr": {
+    "value": 0.999932550456581,
+    "display": "1.000",
+    "script": "models/F/09_revision.R",
+    "description": "simulation (null; 200 draws): mean RR of m1_3"
+  },
+  "F.m.rv.sim.null.m1_3.share": {
+    "value": 0.03,
+    "display": "3%",
+    "script": "models/F/09_revision.R",
+    "description": "simulation (null; 200 draws): share of draws whose 95% CI for m1_3 excludes 1"
+  },
+  "F.m.rv.sim.null.post.mean_rr": {
+    "value": 1.00013599485974,
+    "display": "1.000",
+    "script": "models/F/09_revision.R",
+    "description": "simulation (null; 200 draws): mean RR of post"
+  },
+  "F.m.rv.sim.null.post.share": {
+    "value": 0.06,
+    "display": "6%",
+    "script": "models/F/09_revision.R",
+    "description": "simulation (null; 200 draws): share of draws whose 95% CI for post excludes 1"
+  },
+  "F.m.rv.sim.sd_w40": {
+    "value": 1.15217295712804,
+    "display": "1.15",
+    "script": "models/F/09_revision.R",
+    "description": "SD of the last-week anomaly (deg C)"
+  },
+  "F.m.rv.state.m0_9": {
+    "value": 1.05246575914778,
+    "display": "1.05 (95% CI 1.00, 1.11)",
+    "script": "models/F/09_revision.R",
+    "description": "months 0-9 anomaly RR, errors clustered by state; lo=0.997043 hi=1.11097"
+  },
+  "F.m.rv.state.m1_3": {
+    "value": 1.01115433234128,
+    "display": "1.01 (95% CI 1.00, 1.03)",
+    "script": "models/F/09_revision.R",
+    "description": "months 1-3 anomaly RR, errors clustered by state; lo=0.995779 hi=1.02677"
+  },
+  "F.m.rv.state.placebo": {
+    "value": 1.01252119869177,
+    "display": "1.01 (95% CI 1.00, 1.03)",
+    "script": "models/F/09_revision.R",
+    "description": "post-birth anomaly RR (months +1, +2), errors clustered by state; lo=0.998036 hi=1.02722"
+  },
+  "F.m.rv.statefy.m0_9": {
+    "value": 1.01222166388339,
+    "display": "1.01 (95% CI 0.98, 1.05)",
+    "script": "models/F/09_revision.R",
+    "description": "months 0-9 anomaly RR with state x financial-year fixed effects; lo=0.978273 hi=1.04735"
+  },
+  "F.m.rv.statefy.m1_3": {
+    "value": 1.00499922566251,
+    "display": "1.00 (95% CI 0.99, 1.02)",
+    "script": "models/F/09_revision.R",
+    "description": "months 1-3 anomaly RR with state x financial-year fixed effects; lo=0.993491 hi=1.01664"
+  },
+  "F.m.rv.statefy.placebo": {
+    "value": 1.00489754730179,
+    "display": "1.00 (95% CI 1.00, 1.01)",
+    "script": "models/F/09_revision.R",
+    "description": "post-birth anomaly RR with state x financial-year fixed effects; lo=0.995073 hi=1.01482"
+  },
+  "F.m.rv.stratum.inst090.m1_3": {
+    "value": 0.995252962806389,
+    "display": "1.00 (95% CI 0.98, 1.01)",
+    "script": "models/F/09_revision.R",
+    "description": "months 1-3 anomaly RR, stratum inst090; lo=0.979719 hi=1.01103"
+  },
+  "F.m.rv.stratum.inst090.n": {
+    "value": 22680,
+    "display": "22,680",
+    "script": "models/F/09_revision.R",
+    "description": "unit-months, stratum inst090"
+  },
+  "F.m.rv.stratum.inst090.placebo": {
+    "value": 1.00574256390178,
+    "display": "1.01 (95% CI 0.99, 1.02)",
+    "script": "models/F/09_revision.R",
+    "description": "post-birth anomaly RR, stratum inst090; lo=0.991324 hi=1.02037"
+  },
+  "F.m.rv.stratum.inst_lower.m1_3": {
+    "value": 1.02268902802586,
+    "display": "1.02 (95% CI 1.01, 1.04)",
+    "script": "models/F/09_revision.R",
+    "description": "months 1-3 anomaly RR, stratum inst_lower; lo=1.00892 hi=1.03665"
+  },
+  "F.m.rv.stratum.inst_lower.n": {
+    "value": 37819,
+    "display": "37,819",
+    "script": "models/F/09_revision.R",
+    "description": "unit-months, stratum inst_lower"
+  },
+  "F.m.rv.stratum.inst_lower.placebo": {
+    "value": 1.01630995138291,
+    "display": "1.02 (95% CI 1.00, 1.03)",
+    "script": "models/F/09_revision.R",
+    "description": "post-birth anomaly RR, stratum inst_lower; lo=1.00494 hi=1.0278"
+  },
+  "F.m.rv.stratum.post2017.m1_3": {
+    "value": 1.00690866034501,
+    "display": "1.01 (95% CI 0.99, 1.02)",
+    "script": "models/F/09_revision.R",
+    "description": "months 1-3 anomaly RR, stratum post2017; lo=0.993777 hi=1.02021"
+  },
+  "F.m.rv.stratum.post2017.n": {
+    "value": 22686,
+    "display": "22,686",
+    "script": "models/F/09_revision.R",
+    "description": "unit-months, stratum post2017"
+  },
+  "F.m.rv.stratum.post2017.placebo": {
+    "value": 1.00478316652173,
+    "display": "1.00 (95% CI 0.99, 1.02)",
+    "script": "models/F/09_revision.R",
+    "description": "post-birth anomaly RR, stratum post2017; lo=0.993993 hi=1.01569"
+  },
+  "F.m.rv.stratum.pre2017.m1_3": {
+    "value": 1.00248568651977,
+    "display": "1.00 (95% CI 0.99, 1.01)",
+    "script": "models/F/09_revision.R",
+    "description": "months 1-3 anomaly RR, stratum pre2017; lo=0.990883 hi=1.01422"
+  },
+  "F.m.rv.stratum.pre2017.n": {
+    "value": 37805,
+    "display": "37,805",
+    "script": "models/F/09_revision.R",
+    "description": "unit-months, stratum pre2017"
+  },
+  "F.m.rv.stratum.pre2017.placebo": {
+    "value": 1.02083240725779,
+    "display": "1.02 (95% CI 1.01, 1.03)",
+    "script": "models/F/09_revision.R",
+    "description": "post-birth anomaly RR, stratum pre2017; lo=1.00935 hi=1.03244"
+  }
+}
